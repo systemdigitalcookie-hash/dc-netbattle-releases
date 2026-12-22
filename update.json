@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-netbattle-releases/releases/download/v1.1.0/DC-NetBattle-1.1.0.apk",
-  "sha256": "70bf1abe2b6c7e6aeca7914ebd914bca85b941abe2dbc7fb6d45735b1730d302",
-  "notes": "DC NetBattle 1.1.0: 20 new Battle Chips, 30 in total, all with real MMBN1 art. Guns: M-Cannon, Shotgun, CrossGun, Spreader, TriArrow. Swords: HeroSwrd, FireSwrd, AquaSwrd, ElecSwrd. Bombs: CrosBomb, BigBomb. Waves and Quake: SonicWav, DynaWav, Quake1. Recovery and support: Recov150, Barrier, FstGauge. Navi chips: Roll, GutsMan, ProtoMan. New cracked and broken panels, Barrier aura, paralysis, and 2x Custom Gauge. Letter codes tuned for combo turns, smarter MegaMan and ProtoMan CPU chip choices, and a CHIP LIBRARY (30) screen on the title screen."
+  "versionCode": 3,
+  "versionName": "1.1.1",
+  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-netbattle-releases/releases/download/v1.1.1/DC-NetBattle-1.1.1.apk",
+  "sha256": "8bc99dfe142cda28ed65c47d348de5dc16b379c512c76db46629d97fa79794b6",
+  "notes": "DC NetBattle 1.1.1: QA and polish pass. Multi-touch controls: glide the move pad with one thumb while firing Buster or chips with the other. The battle and sounds pause when you leave the app. Back closes the Chip Library or Custom Select (returns the hand to your folder) instead of leaving the battle. Chip Library gets fling scrolling. Fixed a crash when a killing hit landed mid-shot, cracked panels now break when you step off, and AreaGrab expiry always moves a Navi to a safe intact home panel. The CPU now has a limited chip stock and at most 3 heals, so battles are shorter and fairer. Visual polish: bigger, centred arena on tall phones with a cyber horizon, status pills for Barrier, Invis, Paralyze, FstGauge and ATK+, hexagonal Barrier aura, Invis flicker, Paralyze sparks and yellow tint, AreaGrab column sweep, Charge Shot ready glow on both Navis, slash effects shifted so the target stays visible, hit-stop and screen shake on heavy hits. Manual update check now says when the update server can't be reached."
 }

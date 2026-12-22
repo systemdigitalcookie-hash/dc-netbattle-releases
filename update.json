@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.1.1",
-  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-netbattle-releases/releases/download/v1.1.1/DC-NetBattle-1.1.1.apk",
-  "sha256": "8bc99dfe142cda28ed65c47d348de5dc16b379c512c76db46629d97fa79794b6",
-  "notes": "DC NetBattle 1.1.1: QA and polish pass. Multi-touch controls: glide the move pad with one thumb while firing Buster or chips with the other. The battle and sounds pause when you leave the app. Back closes the Chip Library or Custom Select (returns the hand to your folder) instead of leaving the battle. Chip Library gets fling scrolling. Fixed a crash when a killing hit landed mid-shot, cracked panels now break when you step off, and AreaGrab expiry always moves a Navi to a safe intact home panel. The CPU now has a limited chip stock and at most 3 heals, so battles are shorter and fairer. Visual polish: bigger, centred arena on tall phones with a cyber horizon, status pills for Barrier, Invis, Paralyze, FstGauge and ATK+, hexagonal Barrier aura, Invis flicker, Paralyze sparks and yellow tint, AreaGrab column sweep, Charge Shot ready glow on both Navis, slash effects shifted so the target stays visible, hit-stop and screen shake on heavy hits. Manual update check now says when the update server can't be reached."
+  "versionCode": 4,
+  "versionName": "1.1.2",
+  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-netbattle-releases/releases/download/v1.1.2/DC-NetBattle-1.1.2.apk",
+  "sha256": "c9c728a0debf488846e6bca5a9e8b7656e9a2e7da4cdd79f0cfd51c2ea3c8684",
+  "notes": "DC NetBattle 1.1.2: authentic MMBN1 chip skills and hitboxes. Spreader bursts in a full 3x3, TriArrow fires 3 arrows down your own row, HeroSwrd slashes 3 panels ahead in your row (180), FireSwrd, AquaSwrd and ElecSwrd slash the 3-tall column ahead, MiniBomb hits 1 panel, CrosBomb explodes in a plus, DynaWav is a fast piercing row wave, waves stop at holes, Quake1 drops 3 ahead, Roll hits 3 times and heals 80, GutsMan slams the enemy anywhere and cracks all enemy panels, ProtoMan warps in front of the enemy with a WideSwrd. Exact panel hitbox flashes (red hit, amber covered, cyan CPU telegraph). ProtoMan and MegaMan sprites re-anchored so they stand steady on their panels; ProtoMan now has real warp-move and thrust-shoot animations."
 }

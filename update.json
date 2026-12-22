@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.1.2",
-  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-netbattle-releases/releases/download/v1.1.2/DC-NetBattle-1.1.2.apk",
-  "sha256": "c9c728a0debf488846e6bca5a9e8b7656e9a2e7da4cdd79f0cfd51c2ea3c8684",
-  "notes": "DC NetBattle 1.1.2: authentic MMBN1 chip skills and hitboxes. Spreader bursts in a full 3x3, TriArrow fires 3 arrows down your own row, HeroSwrd slashes 3 panels ahead in your row (180), FireSwrd, AquaSwrd and ElecSwrd slash the 3-tall column ahead, MiniBomb hits 1 panel, CrosBomb explodes in a plus, DynaWav is a fast piercing row wave, waves stop at holes, Quake1 drops 3 ahead, Roll hits 3 times and heals 80, GutsMan slams the enemy anywhere and cracks all enemy panels, ProtoMan warps in front of the enemy with a WideSwrd. Exact panel hitbox flashes (red hit, amber covered, cyan CPU telegraph). ProtoMan and MegaMan sprites re-anchored so they stand steady on their panels; ProtoMan now has real warp-move and thrust-shoot animations."
+  "versionCode": 5,
+  "versionName": "1.1.3",
+  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-netbattle-releases/releases/download/v1.1.3/DC-NetBattle-1.1.3.apk",
+  "sha256": "d7d2816c6b4730e14eea71dccfb727336855858cb044526d1acc3753bf1dd492",
+  "notes": "DC NetBattle 1.1.3: fixes the tiny ProtoMan.EXE (and MegaMan.EXE) on the title cards and move pad caused by the 1.1.2 padded sprite cells. Navis are now scaled by their visible body height, so MegaMan.EXE and ProtoMan.EXE are big, crisp and the same height on the title screen and the battle grid. Buster, Cannon and other shots now leave the Buster barrel at chest height instead of near the feet; sword slashes, hit sparks, Barrier, Invis, paralysis and charge glow are centred on the torso; bombs launch from hand height; ground waves run along the panels; shadows sit under the feet."
 }

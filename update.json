@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.1.4",
-  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-netbattle-releases/releases/download/v1.1.4/dc-netbattle-1.1.4.apk",
-  "sha256": "9b5168394d5f12fec9a86be5ad70c4999ac54b5fae0628d30ddc33dc4e4e76d7",
-  "notes": "DC NetBattle 1.1.4: fixes Navi animations. A Navi standing still now shows its idle pose, the same as the small icon on the move pad. When MegaMan.EXE steps to another panel he plays the MMBN1 teleport (warp) instead of running frames with his arm raised behind him, and ProtoMan.EXE keeps his standing pose while stepping instead of the crouched warp frames that looked like an attack. Step, attack and hit animations only play while that action is happening and then return to idle."
+  "versionCode": 7,
+  "versionName": "1.1.5",
+  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-netbattle-releases/releases/download/v1.1.5/dc-netbattle-1.1.5.apk",
+  "sha256": "731f848d160e84ac44ec197b9fe7524b0e0fc403ee0aa24f248271ef45f07d31",
+  "notes": "DC NetBattle 1.1.5: new Battle Network 6 battle sprite sheets for both Navis. MegaMan.EXE now uses the BN6 battle sheet and ProtoMan.EXE uses the BN6 battle sheet from the EXE 4-6 folder Thomas sent, replacing the MMBN1 sprites. Idle, warp/step, buster, sword and hit animations are re-sliced from the new art, with transparent backgrounds, a shared foot baseline and body anchor so the Navis don't jump between animations. Standing idle still matches the move pad icon, MegaMan steps with the BN6 teleport, and ProtoMan stays standing while stepping. Sizing stays the same as 1.1.3/1.1.4 (body height 1.75 x panel), buster shots leave the barrel, and the title cards show both Navis fully."
 }

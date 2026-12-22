@@ -1,0 +1,7 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-netbattle-releases/releases/download/v1.0.0/DC-NetBattle-1.0.0.apk",
+  "sha256": "5c4f325415d5e8dc5e27d02cdfe37226b497456abe916fc3e0783bdbfbc76ba6",
+  "notes": "DC NetBattle 1.0.0: first release. Real-time 1v1 Mega Man Battle Network battle on a 6x3 red/blue grid. Pick MegaMan.EXE or ProtoMan.EXE, Normal or Spiky AI. Real MMBN1 sprites from Spriters Resource. Custom Gauge and Chip Select with 10 Battle Chips (Cannon, HiCannon, Sword, WideSwrd, LongSwrd, MiniBomb, ShockWav, Recov80, AreaGrab, Invis). Touch 3x3 move pad, auto-charging Buster, tappable chip cards, chiptune SFX, Wi-Fi updates."
+}
